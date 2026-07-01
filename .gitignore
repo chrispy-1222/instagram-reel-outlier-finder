@@ -1,0 +1,29 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local output / scratch
+output/
+*.log
+
+# Internal-only — kept OUT of the (public) repo by default.
+# The build spec contains internal team names, costs, and strategy.
+instagram-reel-outlier-finder-spec.md
+# Real client account list (if you create one) — never publish.
+accounts.json

@@ -1,0 +1,20 @@
+{
+  "name": "instagram-reel-outlier-finder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds high-performing outlier Instagram Reels from restaurant/food accounts for creative inspiration. Internal tool for Button Up Media.",
+  "type": "module",
+  "scripts": {
+    "selftest": "node src/selftest.js",
+    "smoke": "node src/smoke-test.js",
+    "pipeline": "node src/pipeline.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.65.0",
+    "apify-client": "^2.12.0",
+    "dotenv": "^16.4.5"
+  }
+}
